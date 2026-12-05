@@ -50,7 +50,7 @@ Why it matters: without `depends`, nothing makes the game load `town_pack` with 
 - **Links between mods** — who takes whose resources, whether it is declared, how many and of which kinds.
 - **Overrides** — keys shipped by several mods and which one wins.
 - **Patches of foreign resources** — scene and entity patches, with the patched mod.
-- **Warnings** — keys no loaded mod provides.
+- **Warnings** — keys no loaded mod provides and compiled references to assemblies owned by mods missing from direct `depends`. Ownership comes from assembly registration, including for types in a shared namespace.
 - **Summary by mod** and the **load order**.
 
 How keys are matched follows the game: textures by file name, sounds, music, shaders and scenes by their path in the group, entities by kind and id, translations by language and key.

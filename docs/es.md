@@ -50,7 +50,7 @@ Por qué importa: sin `depends`, nada obliga al juego a cargar `town_pack` junto
 - **Enlaces entre mods** — quién toma los recursos de quién, si está declarado, cuántos y de qué clases.
 - **Sustituciones** — claves servidas por varios mods y cuál gana.
 - **Parches de recursos ajenos** — parches de escenas y entidades, con el mod parcheado.
-- **Advertencias** — claves que ningún mod cargado proporciona.
+- **Advertencias** — claves que ningún mod cargado proporciona y referencias compiladas a ensamblados de mods ausentes en las dependencias directas de `depends`. El propietario se identifica al registrar el ensamblado, incluso si comparte un espacio de nombres.
 - **Resumen por mod** y el **orden de carga**.
 
 El emparejamiento de claves sigue las reglas del juego: texturas por nombre de archivo; sonidos, música, shaders y escenas por su ruta dentro del grupo; entidades por clase e id; traducciones por idioma y clave.

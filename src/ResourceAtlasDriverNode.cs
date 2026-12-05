@@ -63,6 +63,7 @@ namespace Cthangover.ResourceAtlas
                 started = true;
                 ValidatorService.WarmUp();
                 var mods = SnapshotMods();
+                var assemblyFindings = DirectAssemblyDependencyAudit.Snapshot(mods);
                 var actions = ScenarioActionFactory.Instance.GetAll()
                     .Select(a => (a.Name, a.GetType().Assembly.GetName().Name))
                     .ToList();
@@ -75,7 +76,9 @@ namespace Cthangover.ResourceAtlas
                 {
                     var context = ValidatorService.Analyze(mods, null, CancellationToken.None);
                     var outsideContext = outside.Count > 0 ? ValidatorService.Analyze(outside, null, CancellationToken.None) : null;
-                    return ResourceAtlasBuilder.Build(mods, context.Graph, actions, outside, outsideContext?.Graph);
+                    var result = ResourceAtlasBuilder.Build(mods, context.Graph, actions, outside, outsideContext?.Graph);
+                    result.Findings.AddRange(assemblyFindings);
+                    return result;
                 });
                 return;
             }

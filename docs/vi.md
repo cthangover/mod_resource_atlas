@@ -50,7 +50,7 @@ Vì sao điều này quan trọng: không có `depends`, không gì buộc game 
 - **Liên kết giữa các mod** — ai lấy tài nguyên của ai, có được khai báo không, bao nhiêu và thuộc loại nào.
 - **Ghi đè** — những khóa do nhiều mod cung cấp và bên nào thắng.
 - **Vá tài nguyên của mod khác** — các bản vá cảnh và entity, kèm mod bị vá.
-- **Cảnh báo** — những khóa không mod nào đang tải cung cấp.
+- **Cảnh báo** — khóa không mod nào đang tải cung cấp và tham chiếu đã biên dịch đến assembly của mod thiếu trong `depends` trực tiếp. Thông tin đăng ký assembly xác định mod sở hữu, kể cả khi dùng chung không gian tên.
 - **Tổng kết theo mod** và **thứ tự tải**.
 
 Cách khớp khóa theo đúng luật của game: texture theo tên tệp; âm thanh, nhạc, shader và cảnh theo đường dẫn trong nhóm; entity theo loại và id; bản dịch theo ngôn ngữ và khóa.

@@ -107,6 +107,9 @@ namespace Cthangover.ResourceAtlas
         /// not part of the game — the isolated game will not find it.
         /// </summary>
         OutsideGame,
+
+        /// <summary>Compiled code references an assembly owned by a mod absent from direct depends.</summary>
+        UndeclaredDirectAssemblyUse,
     }
 
     public sealed class AtlasFinding

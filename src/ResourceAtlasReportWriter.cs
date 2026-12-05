@@ -244,6 +244,7 @@ namespace Cthangover.ResourceAtlas
             AtlasFindingKind.UndeclaredPatch => "Патч чужого ресурса без зависимости",
             AtlasFindingKind.OutsideGame => "Ресурс есть только в модах вне игры",
             AtlasFindingKind.ForeignPlacement => "Пакет ставит расстановки на карту чужого мода",
+            AtlasFindingKind.UndeclaredDirectAssemblyUse => "Сборка другого мода используется без прямой зависимости",
             _ => kind.ToString(),
         };
 
